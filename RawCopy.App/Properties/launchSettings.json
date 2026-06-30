@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "RawCopy.App": {
+      "commandName": "Project",
+      "commandLineArgs": "--test-menu"
+    }
+  }
+}
